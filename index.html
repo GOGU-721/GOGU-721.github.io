@@ -73,9 +73,10 @@
             height: 100%;
             top: 0;
             left: 0;
-            z-index: 0;
+            z-index: 0; /* Behind everything */
             pointer-events: auto;
         }
+        /* Ensure content sits above particles */
         .content-layer {
             position: relative;
             z-index: 10;
@@ -102,7 +103,6 @@
                         <a href="#about" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">About</a>
                         <a href="#skills" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Skills</a>
                         <a href="#projects" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Projects</a>
-                        <a href="#teardowns" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Teardowns</a>
                         <a href="#contact" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Contact</a>
                     </div>
                 </div>
@@ -121,7 +121,6 @@
                 <a href="#about" class="mobile-link block hover:bg-gray-700/50 px-3 py-2 rounded-md text-base font-medium">About</a>
                 <a href="#skills" class="mobile-link block hover:bg-gray-700/50 px-3 py-2 rounded-md text-base font-medium">Skills</a>
                 <a href="#projects" class="mobile-link block hover:bg-gray-700/50 px-3 py-2 rounded-md text-base font-medium">Projects</a>
-                <a href="#teardowns" class="mobile-link block hover:bg-gray-700/50 px-3 py-2 rounded-md text-base font-medium">Teardowns</a>
                 <a href="#contact" class="mobile-link block hover:bg-gray-700/50 px-3 py-2 rounded-md text-base font-medium">Contact</a>
             </div>
         </div>
@@ -144,7 +143,7 @@
                 <a href="#projects" class="w-full sm:w-auto px-8 py-3 bg-primary hover:bg-blue-600 text-white rounded-full font-medium transition-all transform hover:-translate-y-1 shadow-lg shadow-blue-500/30">
                     View Projects
                 </a>
-                <a href="https://github.com/GOGU-721" target="_blank" class="w-full sm:w-auto px-8 py-3 bg-card/80 backdrop-blur-sm hover:bg-gray-700 border border-gray-600 text-white rounded-full font-medium transition-all flex items-center justify-center gap-2">
+                <a href="https://github.com/" target="_blank" class="w-full sm:w-auto px-8 py-3 bg-card/80 backdrop-blur-sm hover:bg-gray-700 border border-gray-600 text-white rounded-full font-medium transition-all flex items-center justify-center gap-2">
                     <i class="fab fa-github text-xl"></i> GitHub
                 </a>
                 <a href="https://www.linkedin.com/in/gokul-b-14075a42a/" target="_blank" class="w-full sm:w-auto px-8 py-3 bg-card/80 backdrop-blur-sm hover:bg-gray-700 border border-gray-600 text-white rounded-full font-medium transition-all flex items-center justify-center gap-2">
@@ -178,6 +177,7 @@
                     </h3>
                     
                     <div class="flex flex-wrap gap-3">
+                        <!-- Skill Tag -->
                         <div class="flex items-center gap-2 px-4 py-2 bg-dark/80 border border-gray-700 rounded-lg shadow-sm hover:border-primary transition-colors cursor-default">
                             <i class="fab fa-python text-yellow-400"></i>
                             <span class="font-medium">Python</span>
@@ -224,7 +224,8 @@
     <section id="projects" class="py-20 content-layer bg-transparent">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16 glass-panel inline-block px-10 py-6 rounded-3xl border border-gray-700/50">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4"> 
+                    Featured Projects</h2>
                 <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
                 <p class="mt-4 text-gray-300 max-w-2xl mx-auto">A selection of my college coursework and personal side projects focused on Data Science, Machine Learning, and Hardware Integration.</p>
             </div>
@@ -613,279 +614,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Hardware Teardown & Reverse Engineering Section -->
-    <section id="teardowns" class="py-20 content-layer glass-panel border-t border-gray-800/50">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <span class="text-primary font-medium tracking-wider uppercase text-sm">Hardware Exploration</span>
-                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">Hardware Teardown Projects</h2>
-                <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
-                <p class="mt-4 text-gray-300 max-w-2xl mx-auto">
-                    Hands-on disassembly of everyday consumer electronics and home appliances to inspect their internal components, circuit layouts, and operating mechanisms.
-                </p>
-            </div>
-
-            <div class="space-y-10">
-
-                <!-- 1. Wireless Optical Computer Mouse -->
-                <article class="bg-card/90 backdrop-blur-md rounded-2xl border border-gray-700 hover:border-primary/50 transition-all p-6 md:p-8 shadow-xl">
-                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 bg-blue-900/50 text-blue-400 rounded-full">Device 01 • Peripherals</span>
-                            <h3 class="text-2xl font-bold mt-2 text-white">Wireless Optical Computer Mouse</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">2.4 GHz RF</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Optical Sensor</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">PCB 210-002260-008</span>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/mouse-1.jpg" alt="Disassembled wireless mouse showing battery and top shell wiring" onclick="openLightbox(this.src)" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/mouse-2.jpg" alt="Close-up of green mouse main circuit board and micro-switches" onclick="openLightbox(this.src)" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-primary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-eye"></i> What I Saw Inside
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>Single 1.5 V AA battery slot connected to the green main circuit board.</li>
-                                <li>Small power boost coil marked <code class="text-blue-400">100</code> to step up battery voltage.</li>
-                                <li>Yellow-top push buttons (micro-switches) for left, right, and middle clicks.</li>
-                                <li>Optical tracking sensor slot in the center and a mechanical scroll wheel.</li>
-                                <li>Twisted colorful wires linking the top shell buttons to the main board.</li>
-                            </ul>
-                        </div>
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-secondary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-cogs"></i> How It Works
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>The boost coil steps up the 1.5 V AA battery power to run the internal chips.</li>
-                                <li>The optical sensor shines light onto the desk and captures tiny surface snapshots to track movement.</li>
-                                <li>Pressing any button closes a micro-switch and sends an electrical click signal.</li>
-                                <li>A wireless chip packs movement and click data into radio signals sent to the PC's USB receiver.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 2. Scientific Calculator -->
-                <article class="bg-card/90 backdrop-blur-md rounded-2xl border border-gray-700 hover:border-primary/50 transition-all p-6 md:p-8 shadow-xl">
-                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 bg-purple-900/50 text-purple-400 rounded-full">Device 02 • Embedded Electronics</span>
-                            <h3 class="text-2xl font-bold mt-2 text-white">Scientific Calculator (Casio fx-991ES PLUS 2nd Edition)</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Dual Solar + Cell</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Chip-on-Board</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Dot-Matrix LCD</span>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/calc-1.jpg" alt="Casio fx-991ES PLUS 2nd edition front keypad and LCD" onclick="openLightbox(this.src)" class="w-full h-72 object-contain bg-slate-950 hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/calc-2.jpg" alt="Calculator internal PCB, TRONY solar panel, and button cell" onclick="openLightbox(this.src)" class="w-full h-72 object-contain bg-slate-950 hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-primary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-eye"></i> What I Saw Inside
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>A <strong class="text-white">TRONY</strong> solar panel at the top alongside a round button-cell backup battery.</li>
-                                <li>Thin red wires soldering both power sources to the main green PCB (<code class="text-blue-400">YX65889-2</code>).</li>
-                                <li>A black epoxy drop (<code class="text-blue-400">U1</code>) protecting the calculator's main processor chip.</li>
-                                <li>A flexible orange-gold ribbon strip connecting the board directly to the LCD screen.</li>
-                            </ul>
-                        </div>
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-secondary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-cogs"></i> How It Works
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>The solar panel powers the calculator in bright light, while the coin cell takes over in dim rooms.</li>
-                                <li>Pressing a key presses a conductive rubber pad onto copper tracks underneath, closing a grid circuit.</li>
-                                <li>The processor under the black epoxy reads which row and column connected and computes the math.</li>
-                                <li>Display signals travel up the flat ribbon cable to turn pixels on and off on the LCD.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 3. Smartphone Assembly -->
-                <article class="bg-card/90 backdrop-blur-md rounded-2xl border border-gray-700 hover:border-primary/50 transition-all p-6 md:p-8 shadow-xl">
-                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 bg-teal-900/50 text-teal-400 rounded-full">Device 03 • Mobile Hardware</span>
-                            <h3 class="text-2xl font-bold mt-2 text-white">Smartphone Assembly (Lenovo BL244 Architecture)</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">3.8V 4900mAh Li-Ion</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">EMI Shielded PCB</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">FPC Ribbon</span>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/phone-1.jpg" alt="Smartphone disassembled back cover, chassis, battery, and boards" onclick="openLightbox(this.src)" class="w-full h-56 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/phone-2.jpg" alt="Close-up of smartphone motherboard and charging sub-board" onclick="openLightbox(this.src)" class="w-full h-56 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/phone-3.jpg" alt="Lenovo 4900mAh battery installed inside mid-frame" onclick="openLightbox(this.src)" class="w-full h-56 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-primary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-eye"></i> What I Saw Inside
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>A large 3.8 V, 4900 mAh Lenovo lithium-ion battery occupying the center bay.</li>
-                                <li>The main motherboard at the top covered with metal shields and holding the camera modules.</li>
-                                <li>A smaller charging board at the bottom containing the micro-USB port and speaker contacts.</li>
-                                <li>A flat ribbon cable running down the side to join the top and bottom circuit boards.</li>
-                            </ul>
-                        </div>
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-secondary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-cogs"></i> How It Works
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>Power enters through the bottom charging port and travels up the flat ribbon to charge the battery.</li>
-                                <li>The top motherboard houses the main processor, memory, and wireless radios; its metal shields block interference.</li>
-                                <li>Camera sensors plug directly into snap-on motherboard sockets to send image data to the processor.</li>
-                                <li>Splitting top and bottom boards keeps heavy charging parts away from sensitive logic chips.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 4. Electric Dry Iron -->
-                <article class="bg-card/90 backdrop-blur-md rounded-2xl border border-gray-700 hover:border-primary/50 transition-all p-6 md:p-8 shadow-xl">
-                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 bg-orange-900/50 text-orange-400 rounded-full">Device 04 • Thermal Appliances</span>
-                            <h3 class="text-2xl font-bold mt-2 text-white">Electric Dry Iron (Philips Soleplate Architecture)</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">230V AC Mains</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Nichrome Heater</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Bimetallic Thermostat</span>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/iron-1.jpg" alt="Inside view of iron soleplate showing U-shaped heater and thermostat" onclick="openLightbox(this.src)" class="w-full h-72 object-contain bg-slate-950 hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/iron-2.jpg" alt="Disassembled iron housing, temperature dial, and cloth-braided power cord" onclick="openLightbox(this.src)" class="w-full h-72 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-primary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-eye"></i> What I Saw Inside
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>A heavy metal soleplate with a U-shaped heating tube built right into the base.</li>
-                                <li>A central thermostat switch with a thin metal strip and contact points.</li>
-                                <li>A rotary temperature dial on top that pushes down on the center thermostat shaft.</li>
-                                <li>A heat-resistant cloth-braided power cord with live, neutral, and earth safety terminals.</li>
-                            </ul>
-                        </div>
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-secondary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-cogs"></i> How It Works
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>Mains electricity flows through the U-shaped resistance wire, turning electrical energy into heat.</li>
-                                <li>As the plate warms up, the bimetallic strip bends from the heat and snaps the switch open to cut power.</li>
-                                <li>When the iron cools slightly, the strip straightens back and reconnects power automatically.</li>
-                                <li>Turning the dial sets how far the strip must bend before breaking contact, controlling fabric temperature.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 5. Electric Kettle -->
-                <article class="bg-card/90 backdrop-blur-md rounded-2xl border border-gray-700 hover:border-primary/50 transition-all p-6 md:p-8 shadow-xl">
-                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 bg-red-900/50 text-red-400 rounded-full">Device 05 • Heating & Safety Control</span>
-                            <h3 class="text-2xl font-bold mt-2 text-white">Electric Kettle (1350 W Cordless Base Architecture)</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">230V / 1350W</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">360° Brass Coupler</span>
-                            <span class="text-xs px-2.5 py-1 bg-dark/80 border border-gray-700 rounded text-gray-300">Auto Boil-Off</span>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/kettle-1.jpg" alt="Underside of stainless steel kettle showing 1350W circular heating element" onclick="openLightbox(this.src)" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/kettle-2.jpg" alt="360-degree cordless brass ring connector and bimetallic safety disc" onclick="openLightbox(this.src)" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                        <div class="overflow-hidden rounded-xl border border-gray-700 bg-dark">
-                            <img src="teardown/kettle-3.jpg" alt="Kettle ON/OFF rocker switch with high-temperature insulated wires" onclick="openLightbox(this.src)" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-300 cursor-zoom-in">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-primary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-eye"></i> What I Saw Inside
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>A circular metal heating ring (<code class="text-blue-400">230V ~ 50Hz 1350W</code>) bonded beneath the stainless steel floor.</li>
-                                <li>A central 360-degree cordless connector with concentric brass rings and a copper safety disc.</li>
-                                <li>A black ON/OFF rocker switch wired with thick heat-resistant red and white leads.</li>
-                                <li>A small neon indicator bulb inside the plastic base cover to show when power is active.</li>
-                            </ul>
-                        </div>
-                        <div class="bg-dark/60 p-5 rounded-xl border border-gray-700/70">
-                            <h4 class="text-secondary font-semibold mb-3 flex items-center gap-2">
-                                <i class="fas fa-cogs"></i> How It Works
-                            </h4>
-                            <ul class="space-y-2 text-gray-300 text-sm list-disc list-inside">
-                                <li>Setting the kettle onto its base connects the concentric brass rings so it can rotate 360° while powered.</li>
-                                <li>Flipping the switch sends 1350 W through the circular heater, rapidly boiling the water above it.</li>
-                                <li>When water boils, steam travels down an internal tube to heat a bimetallic disc that snaps the switch OFF.</li>
-                                <li>If switched on empty, the dry-boil disc beneath the plate trips immediately to prevent overheating.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
     <!-- Contact Section -->
     <section id="contact" class="py-20 content-layer glass-panel border-t border-gray-800/50">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -914,7 +642,7 @@
             </div>
             
             <div class="flex items-center gap-6">
-                <a href="https://github.com/GOGU-721" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub">
+                <a href="https://github.com/" target="_blank" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub">
                     <i class="fab fa-github text-xl"></i>
                 </a>
                 <a href="https://www.linkedin.com/in/gokul-b-14075a42a/" target="_blank" class="text-gray-400 hover:text-[#0A66C2] transition-colors" aria-label="LinkedIn">
@@ -925,13 +653,8 @@
                 </a>
             </div>
         </div>
+       
     </footer>
-
-    <!-- Fullscreen Image Lightbox Modal -->
-    <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 cursor-zoom-out">
-        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-gray-300 hover:text-white text-3xl focus:outline-none">&times;</button>
-        <img id="lightbox-img" src="" alt="Full view" class="max-h-[90vh] max-w-[92vw] rounded-xl border border-gray-700 shadow-2xl">
-    </div>
 
     <!-- Particles Initialization and Scripts -->
     <script>
@@ -954,21 +677,6 @@
             });
         });
 
-        // Lightbox functions
-        function openLightbox(src) {
-            const modal = document.getElementById('lightbox');
-            document.getElementById('lightbox-img').src = src;
-            modal.classList.remove('hidden');
-        }
-
-        function closeLightbox() {
-            document.getElementById('lightbox').classList.add('hidden');
-        }
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') closeLightbox();
-        });
-
         // Particles.js Config for Neural Network effect
         particlesJS('particles-js', {
             "particles": {
@@ -980,7 +688,7 @@
                     }
                 },
                 "color": {
-                    "value": ["#3b82f6", "#8b5cf6"]
+                    "value": ["#3b82f6", "#8b5cf6"] // Primary and Secondary colors
                 },
                 "shape": {
                     "type": "circle",
